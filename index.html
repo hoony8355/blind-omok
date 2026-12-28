@@ -489,7 +489,7 @@ function finishGame(){
     else{run.res.push('L');end=true}
     st.bs=Math.max(st.bs,run.wins);st.bst=Math.max(st.bst,run.score);
   }
-  LS.set('bo_stats',st);renderStats();
+  LS.set('bo_stats',st);renderStats();renderHud();
   msg(title+' · 내 돌 '+mine+'개 · 판 위의 「나」「AI」 표시로 실제 주인을 확인하세요.');
   showResult(title,res,gain,end);
 }
